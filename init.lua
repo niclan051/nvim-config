@@ -1,2 +1,2 @@
-require("config.options")
-require("config.lsp")
+require("options")
+require("lsp")
